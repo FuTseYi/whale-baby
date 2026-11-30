@@ -98,17 +98,17 @@ whale-baby/
 └── README.md
 ```
 
-`.agents/skills/` 为唯一正式 Skill 源码目录，每个 Skill 独立组织；`templates/` 仅供开发使用，不参与安装与打包。未完成的业务目录为开发脚手架，不作为正式 Skill 发布。
+`.agents/skills/` 为唯一 Skill 源码目录，每个 Skill 独立组织；`templates/` 仅供开发使用，不参与安装与打包。现有三个 Skill 已预置业务脚手架，未完成前不启用、不发布。
 
 ### 贡献方式
 
 | 模板 | 用途 |
 | --- | --- |
-| [SKILL.md](templates/SKILL.md) | 复制至对应 Skill 目录，填写触发、流程、知识、输出与边界；将 name 改为目录名，替换所有占位内容与示例路径 |
+| [SKILL.md](templates/SKILL.md) | 统一开发模板；现有 Skill 直接在对应目录的 `SKILL.md` 中完善业务，新建 Skill 时复用模板 |
 | [knowledge-card.md](templates/knowledge-card.md) | 在对应 references/ 中按主题组织业务知识，区分稳定、动态与经验知识 |
 | [evaluation-record.md](templates/evaluation-record.md) | 根据真实黄金问题记录自测和双端验收结果 |
 
-采用标准 Agent Skills 格式与 Markdown 输出，结论、下一步、出处为必选，其余按需组织。知识须可追溯，动态知识注明有效期，经验建议与官方规则明确区分。具体编写和评测规则见对应模板。
+采用标准 Agent Skills 格式，`name` 与 Skill 目录同名，`description` 写明能力与触发场景。完成所有占位内容，按需组织业务流程和子章节，引用实际存在的知识文件，保留通用输出与能力边界。结论、下一步、出处为必选，其余按需组织。
 
 第一期仅提供学习与社区参与指引，不代报名、审批、批改作业、发积分金币、领取或提交任务，不对接平台 API，不讲解课程具体内容。
 
